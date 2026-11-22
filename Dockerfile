@@ -3,7 +3,7 @@ FROM seffeng/alpine:3.21
 LABEL author="zxf <seffeng@live.com>"
 
 ARG BASE_DIR="/opt/websrv"
-ARG PHP_VERSION="php-8.2.35"
+ARG PHP_VERSION="php-8.2.36"
 ARG REDIS_EXT_VERSION="redis-6.3.0"
 ARG LIBICONV_VERSION="libiconv-1.19"
 
