@@ -2,6 +2,7 @@
 
 # 版本
 
+* [8.6 , 8.6.0](https://github.com/seffeng/docker-php/tree/8.6)
 * [8.5 , 8.5.13 , latest](https://github.com/seffeng/docker-php/tree/8.5)
 * [8.4 , 8.4.28](https://github.com/seffeng/docker-php/tree/8.4)
 * [8.3 , 8.3.37](https://github.com/seffeng/docker-php/tree/8.3)
