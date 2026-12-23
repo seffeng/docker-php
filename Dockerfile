@@ -1,11 +1,11 @@
-FROM seffeng/alpine:3.24
+FROM seffeng/alpine:3.25
 
 LABEL author="zxf <seffeng@live.com>"
 
 ARG BASE_DIR="/opt/websrv"
-ARG PHP_VERSION="php-8.6.0"
-ARG REDIS_EXT_VERSION="redis-6.3.0"
-ARG LIBICONV_VERSION="libiconv-1.19"
+ARG PHP_VERSION="php-8.6.1"
+ARG REDIS_EXT_VERSION="redis-6.4.0"
+ARG LIBICONV_VERSION="libiconv-1.19.1"
 
 ENV CONFIG_DIR="${BASE_DIR}/config/php"\
  INSTALL_DIR="${BASE_DIR}/program/php"\
